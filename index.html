@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio ด้านเทคโนโลยีสารสนเทศ</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #ffffff;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            padding: 15px 20px;
+            text-decoration: none;
+            color: #2a5298;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background: #eaf0ff;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #2a5298;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table th, table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        table th {
+            background: #2a5298;
+            color: white;
+        }
+
+        footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 24px;
+            }
+            nav a {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="flex-container">
+    <img src="https://cdn.pixabay.com/photo/2017/09/19/19/13/siam-2766253_1280.jpg" alt="profile" width="50px" height="70px">
+</div>
+<header>
+    <h1>ปฐพล จันทร์ต๊ะฝั้น</h1>
+    <p>นักเรียนแผนการเรียน Gifted Computer | สนใจด้านเทคโนโลยีสารสนเทศ</p>
+</header>
+
+<nav>
+    <a href="#about">เกี่ยวกับฉัน</a>
+    <a href="#education">การศึกษา</a>
+    <a href="#skills">ทักษะไอที</a>
+    <a href="#experience">ประสบการณ์</a>
+    <a href="#activities">กิจกรรม</a>
+</nav>
+
+<section id="about">
+    <h2>เกี่ยวกับฉัน</h2>
+    <div class="card">
+        <p>
+            ผมมีความสนใจด้านเทคโนโลยีสารสนเทศ เนื่องจากเล็งเห็นถึงบทบาทสำคัญของไอที
+            ในการพัฒนาสังคมและการแก้ไขปัญหาในชีวิตประจำวัน ความสนใจดังกล่าวเริ่มต้นจากการใช้งานคอมพิวเตอร์
+            และพัฒนาสู่การเรียนรู้การเขียนโปรแกรมและการทำงานของระบบคอมพิวเตอร์
+            ซึ่งช่วยฝึกกระบวนการคิดอย่างเป็นระบบและการแก้ปัญหาอย่างมีเหตุผล
+        </p>
+        <p>
+            ผมมีความมุ่งมั่นที่จะศึกษาต่อด้านเทคโนโลยีสารสนเทศในระดับอุดมศึกษา
+            เพื่อนำความรู้ไปต่อยอดในการประกอบอาชีพและสร้างสรรค์เทคโนโลยีที่เป็นประโยชน์ต่อสังคม
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>ประวัติการศึกษา</h2>
+    <div class="card">
+        <ul>
+            <li><strong>โรงเรียน:</strong> บุญวาทย์วิทยาลัย</li>
+            <li><strong>แผนการเรียน:</strong> Gifted Computer</li>
+            <li><strong>ระดับชั้น:</strong> มัธยมศึกษาปีที่ 4</li>
+            <li><strong>เกรดเฉลี่ยสะสม:</strong> 3.51</li>
+            <li><strong>วิชาที่ถนัด:</strong> คณิตศาสตร์ และวิทยาศาสตร์</li>
+            <li><strong>ความถนัดพิเศษ:</strong> Coding</li>
+        </ul>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>ทักษะด้านเทคโนโลยีสารสนเทศ</h2>
+    <div class="card">
+        <table>
+            <tr>
+                <th>ด้าน</th>
+                <th>รายละเอียด</th>
+                <th>ระดับ</th>
+            </tr>
+            <tr>
+                <td>ภาษาโปรแกรม</td>
+                <td>Python, C, HTML/CSS</td>
+                <td>พื้นฐาน – ปานกลาง</td>
+            </tr>
+            <tr>
+                <td>ภาษาโปรแกรม</td>
+                <td>JavaScript, Scratch</td>
+                <td>พื้นฐาน</td>
+            </tr>
+            <tr>
+                <td>เครื่องมือ</td>
+                <td>VS Code, GitHub, Microsoft Office, Canva</td>
+                <td>ปานกลาง</td>
+            </tr>
+            <tr>
+                <td>ทักษะการคิด</td>
+                <td>วิเคราะห์ปัญหา / เขียนขั้นตอนวิธี</td>
+                <td>ปานกลาง</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<section id="experience">
+    <h2>ประสบการณ์และผลงานด้านไอที</h2>
+    <div class="card">
+        <p>
+            มีประสบการณ์ทำโครงงานในรายวิชาคอมพิวเตอร์ การทดลองเขียนโปรแกรมจากตัวอย่างจริง
+            และการแก้ไขข้อผิดพลาดของโปรแกรม
+        </p>
+        <p>
+            ได้เรียนรู้การนำความรู้ด้านไอทีมาประยุกต์ใช้จริง
+            และฝึกการทำงานอย่างเป็นระบบ
+        </p>
+    </div>
+</section>
+
+<section id="activities">
+    <h2>กิจกรรมและการพัฒนาตนเอง</h2>
+    <div class="card">
+        <ul>
+            <li>เรียนรู้ด้วยตนเองผ่าน YouTube และคอร์สออนไลน์</li>
+            <li>ฝึกเขียนโค้ดและทำแบบฝึกหัดเพิ่มเติม</li>
+            <li>เข้าร่วมกิจกรรมที่เกี่ยวข้องกับเทคโนโลยีและคอมพิวเตอร์</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>© Portfolio ด้านเทคโนโลยีสารสนเทศ</p>
+</footer>
+
+</body>
+</html>
